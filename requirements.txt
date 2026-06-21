@@ -1,0 +1,5 @@
+botasaurus
+botasaurus-requests
+botasaurus-driver
+botasaurus-proxy-authentication
+beautifulsoup4

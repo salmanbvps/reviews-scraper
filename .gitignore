@@ -1,0 +1,27 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+
+# Virtualenvs
+.venv/
+venv/
+env/
+
+# Botasaurus runtime / scraped data (do not commit personal data or secrets)
+output/
+cache/
+profiles/
+error_logs/
+
+# Local tooling / editor / OS
+.claude/
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Scratch / debug
+*.log
+debug_*.py
+*_probe.txt
